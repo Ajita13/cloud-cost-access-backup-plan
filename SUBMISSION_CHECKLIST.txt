@@ -1,0 +1,10 @@
+TASK 5 SUBMISSION CHECKLIST
+[ ] Read the PDF report and confirm name/course details if needed.
+[ ] Review the editable DOCX.
+[ ] Open the Excel workbook and verify assumptions/quantities.
+[ ] Open the PNG diagram; optionally edit the .drawio source at https://app.diagrams.net/.
+[ ] Build a live estimate in https://calculator.aws/ using ap-south-1 and export PDF/CSV.
+[ ] Replace indicative rates in workbook with calculator values if required by reviewer.
+[ ] Add the calculator export/screenshot to your final submission document.
+[ ] Upload PDF or Google Doc to Google Drive and set access to Anyone with the link can view.
+[ ] Submit the shareable URL in VirtualWorks Task 5.
